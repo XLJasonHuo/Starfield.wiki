@@ -15,7 +15,7 @@ These wiki pages will contain information you need to know about Starfield.
 
 5: color and shape
 
-### These terms will be covered both from the Computer Science perspective (if any) and from the mathematic perspective (if any)
+### These terms will be covered both from the Computer Science perspective (if any) and from the Mathematic perspective (if any)
 
 ## Demonstration of Starfield
 
