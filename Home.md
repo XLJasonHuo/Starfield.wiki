@@ -17,7 +17,7 @@ We will cover terms / syntaxes such as:
 
 ## Demonstration of Starfield
 
-![demonstration](https://media.giphy.com/media/l3vRnoppYtfEbemBO/giphy.gif# ## # )
+![demonstration](https://media.giphy.com/media/l3vRnoppYtfEbemBO/giphy.gif)
 
 
 
