@@ -12,9 +12,7 @@ These wiki pages will contain information you need to know about Starfield.
 
 3: translate
 
-4: this.
-
-5: color and shape
+4: color and shape
 
 
 ### These terms will be covered both from the Computer Science perspective (if any) and from the Mathematic perspective (if any)
