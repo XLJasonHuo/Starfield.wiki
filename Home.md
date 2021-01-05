@@ -3,6 +3,7 @@
 ## Coding Challenge: Starfield
 These wiki pages will contain information you need to know about Starfield. 
 
+
 ### We will cover terms / syntaxes such as:
                          
 1: function 
@@ -15,7 +16,10 @@ These wiki pages will contain information you need to know about Starfield.
 
 5: color and shape
 
+
 ### These terms will be covered both from the Computer Science perspective (if any) and from the Mathematic perspective (if any)
+
+
 
 ## Demonstration of Starfield
 
