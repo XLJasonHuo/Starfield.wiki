@@ -14,7 +14,9 @@ This statement is a really important part of the project. Translation will decid
 
 ### Syntax
 function Star() {...}
+
 function setup() {...}
+
 function draw() {...}
 
 ### Description
