@@ -45,7 +45,9 @@ var sx = map(this.x / this.z, 0, 1, 0, width);
 
 var sy = map(this.y / this.z, 0, 1, 0, height);
 
-var r = map(this.z, 0, width, 16, 0); 
+var r = map(this.z, 0, width, 16, 0);
 
+speed = map(mouseX, 0, width, 0, 30);
+ 
 ## Description
-Maping helped our code dramatically, mapping can convert the number, which is the first parameter. This will dictate the movement of our stars.
+Mapping helped our code dramatically, mapping can convert the number, which is the first parameter. This will dictate the movement of our stars. The speed statement will allow the user to control the speed of the starfield. This is all thanks to the map() function. 
